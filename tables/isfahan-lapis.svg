@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="lapis-base" cx="50%" cy="44%" r="70%">
+      <stop offset="0%" stop-color="#17488a" />
+      <stop offset="52%" stop-color="#0d2c5a" />
+      <stop offset="100%" stop-color="#06142e" />
+    </radialGradient>
+    <pattern id="isfahan-girih" width="96" height="96" patternUnits="userSpaceOnUse">
+      <!-- 8-Pointed Persian Girih Star & Octagon Tilework -->
+      <rect x="26" y="26" width="44" height="44" fill="none" stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1.2" />
+      <rect x="26" y="26" width="44" height="44" transform="rotate(45 48 48)" fill="none" stroke="#D4AF37" stroke-opacity="0.16" stroke-width="1.2" />
+      <circle cx="48" cy="48" r="10" fill="none" stroke="#38BDF8" stroke-opacity="0.13" stroke-width="1" />
+      <circle cx="48" cy="48" r="2.2" fill="#D4AF37" fill-opacity="0.22" />
+      <path d="M0 48 L18 48 M78 48 L96 48 M48 0 L48 18 M48 78 L48 96" stroke="#38BDF8" stroke-opacity="0.11" stroke-width="1" />
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#D4AF37" stroke-opacity="0.1" stroke-width="1" />
+      <circle cx="96" cy="0" r="14" fill="none" stroke="#D4AF37" stroke-opacity="0.1" stroke-width="1" />
+      <circle cx="0" cy="96" r="14" fill="none" stroke="#D4AF37" stroke-opacity="0.1" stroke-width="1" />
+      <circle cx="96" cy="96" r="14" fill="none" stroke="#D4AF37" stroke-opacity="0.1" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="720" height="960" fill="url(#lapis-base)" />
+  <rect width="720" height="960" fill="url(#isfahan-girih)" />
+</svg>

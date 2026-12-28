@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 960" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="walnut-light" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#5e3b24" />
+      <stop offset="50%" stop-color="#3c2313" />
+      <stop offset="100%" stop-color="#1b0e07" />
+    </radialGradient>
+    <filter id="walnut-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.11" numOctaves="4" seed="11" result="noise" />
+      <feColorMatrix type="matrix" in="noise" values="
+        0.35 0 0 0 0.14
+        0.22 0 0 0 0.07
+        0.10 0 0 0 0.02
+        0    0 0 0.42 0" />
+    </filter>
+    <linearGradient id="satin-sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3d574" stop-opacity="0.07" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.24" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="960" fill="url(#walnut-light)" />
+  <rect width="720" height="960" filter="url(#walnut-grain)" />
+  <!-- Subtle dark hardwood plank veins -->
+  <g stroke="#140904" stroke-opacity="0.28" fill="none">
+    <path d="M0 120 Q220 95 480 132 T720 110" stroke-width="5" />
+    <path d="M0 280 Q260 315 500 272 T720 295" stroke-width="3.5" />
+    <path d="M0 470 Q200 440 460 482 T720 460" stroke-width="4.5" />
+    <path d="M0 660 Q280 695 520 650 T720 675" stroke-width="4" />
+    <path d="M0 830 Q210 800 470 842 T720 820" stroke-width="5" />
+  </g>
+  <rect width="720" height="960" fill="url(#satin-sheen)" />
+</svg>
